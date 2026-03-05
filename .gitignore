@@ -1,0 +1,12 @@
+.env
+*.db
+*.done
+run_checkpoint.json
+run_checkpoint.tmp
+reports/
+venv/
+__pycache__/
+*.pyc
+*.egg-info/
+dist/
+build/
